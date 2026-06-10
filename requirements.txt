@@ -1,0 +1,18 @@
+# Configuration (poc/config.py)
+pydantic
+pydantic-settings
+
+# AST Parsing & Chunking (poc/chunker.py)
+tree-sitter==0.21.3
+tree-sitter-javascript==0.21.3
+tree-sitter-typescript==0.21.2
+tiktoken
+
+# Vector Database (poc/check_qdrant.py, poc/embedder.py, poc/retriever.py)
+qdrant-client
+
+# Embeddings (poc/embedder.py)
+sentence-transformers
+
+# Relational Database (poc/db.py)
+mysql-connector-python
